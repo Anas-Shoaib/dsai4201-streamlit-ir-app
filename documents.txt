@@ -1,0 +1,4 @@
+Large Language Models (LLMs) enable advanced text generation.
+Transformers use self-attention for better NLP performance.
+Retrieval-Augmented Generation combines search with generation.
+Cosine similarity measures how close two vectors are.
